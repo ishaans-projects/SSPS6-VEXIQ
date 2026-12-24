@@ -13,8 +13,15 @@ Hi! We are **Team 6** from the **Sam Sherratt VEX Team**, and we built and coded
 **Jerry X** is our VEX IQ competition robot. We wrote our code in Python so Jerry X can drive smoothly with two drive motors, lift game pieces with an arm that locks in the air so it doesn't fall down, open and close the claw with just one button, and use a Touch LED light to warn us with sirens and beeps if a wire ever pops out!
 
 ---
+## 2. Setup
 
-## 2. Port Map & Hardware Configuration
+before running this robot hear are some things you have to do for best performance
+  *keep claw Closed
+  *keep arm at most bottom it can go
+  *listen to alarm unless you specifically want disconnected
+  *to charge remove jerryX sign
+
+## 3. Port Map & Hardware Configuration
 
 Here is where we plugged everything into the VEX IQ Brain and how we set each part up in our code:
 
@@ -29,7 +36,7 @@ Here is where we plugged everything into the VEX IQ Brain and how we set each pa
 
 ---
 
-## 3. Driver Controls
+## 4. Driver Controls
 
 Here is how we drive **Jerry X** with the controller:
 
@@ -43,7 +50,7 @@ Here is how we drive **Jerry X** with the controller:
 
 ---
 
-## 4. Startup Sequence (`init`)
+## 5. Startup Sequence (`init`)
 
 When we press **Start** on the VEX IQ Brain, **Jerry X** runs a 3-step checklist before we start driving:
 
@@ -58,7 +65,7 @@ When we press **Start** on the VEX IQ Brain, **Jerry X** runs a 3-step checklist
 
 ---
 
-## 5. Touch LED Status & Wire Alarm (`Port 10`)
+## 6. Touch LED Status & Wire Alarm (`Port 10`)
 
 During a match or practice run, our **Touch LED (`check` on Port 10)** acts like a health monitor for the claw motor (`Port 4`):
 
@@ -74,7 +81,7 @@ During a match or practice run, our **Touch LED (`check` on Port 10)** acts like
 
 ---
 
-## 6. Deep Dive: How Our Python Code Works
+## 7. Deep Dive: How Our Python Code Works
 
 We split our code into **chunks** (functions and background threads) so the Brain can drive, move the arm, toggle the claw, and watch for loose wires all at the exact same time:
 
@@ -109,7 +116,7 @@ We split our code into **chunks** (functions and background threads) so the Brai
 
 ---
 
-## 7. Quick Troubleshooting
+## 8. Quick Troubleshooting
 
 * **Robot drifts when driving straight:** Make sure the robot is completely still during the `"Calibrating Inertial"` screen at startup.
 * **Touch LED blinks red immediately on start:** Check the Smart Cable on the port listed on the Brain screen (`P4`, `P5`, `P7`, or `P12`) and make sure the plastic clip clicks firmly into the port.
