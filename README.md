@@ -46,7 +46,7 @@ Here is how we drive **Jerry X** with the controller:
 | **L-Up (`buttonLUp`)** | **Raise Arm** | Spins `ArmMotor` forward while we hold the button |
 | **L-Down (`buttonLDown`)** | **Lower Arm** | Spins `ArmMotor` in reverse while we hold the button |
 | **L-Up / L-Down Released** | **Hold Arm** | Stops `ArmMotor` and locks it in place using `HOLD` mode |
-| **R-Up (`buttonRUp`)** | **Toggle Claw** | Press once to open (`-38°`), press again to close (`21°`) |
+| **R-Up (`buttonRUp`)** | **Toggle Claw** | Press once to open (`-70°`), press again to close (`21°`) |
 
 ---
 
